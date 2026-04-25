@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Krisha 👩‍💻
 
-<!--
-**Krisha-Builds/Krisha-Builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Tech + Business Builder in Progress
+💡 Interested in AI, Finance, and solving real-world problems
 
-Here are some ideas to get you started:
+🔥 What I'm Doing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-Building projects using Python
+-Learning Data Analysis and AI
+-Exploring how technology creates value
+
+🧠 My Focus
+
+=Tech + Business (startup mindset)
+-Building useful tools
+
+Improving problem-solving skills
+
+🚀 Current Projects
+(coming soon)
+
+📈 Current Goals
+
+-Build a real product with users
+-Improve coding + logical thinking
+-Turn ideas into real projects
+
+📫 Connect
+
+Open to learning and collaboration
